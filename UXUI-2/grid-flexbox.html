@@ -4,7 +4,9 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>CSS Grid & Flexbox</title>
-    <style>
+
+<!-- CSS Flexbox -->
+    <!-- <style>
         .card-gallery {
             display: flex;
             background-color: black;
@@ -22,7 +24,27 @@
             padding: 20px;
             margin: 10px;
         }
+    </style> -->
+<!-- CSS Gridbox -->
+<style>
+        .card-gallery {
+            display: grid;
+            grid-template-columns: 1fr 2fr 3fr;
+            background-color: black;
+            gap: 30px;
+            /* height: 150px; */
+            flex-direction: row; /* selected axis = main axis, the other is cross axis */
+            justify-content: center;
+            align-items: center; 
+            flex-wrap: wrap;
+        }
 
+        .card {
+            justify-content: space-between;
+            background-color: aqua;
+            padding: 20px;
+            margin: 10px;
+        }
     </style>
 </head>
 <body>
