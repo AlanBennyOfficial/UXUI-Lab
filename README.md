@@ -28,7 +28,7 @@
 ### Git setup:
 ```
 git config --local credential.helper ""
-git config --local credential.useHttpPath tru
+git config --local credential.useHttpPath true
 git remote set-url origin https://github.com/alanbennyofficial/UXUI-Lab.git
 ```
 
